@@ -189,9 +189,29 @@
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Consentement cookies">
     <h3>Nous respectons votre vie privée</h3>
     <p>Nous utilisons des cookies pour mesurer l'audience et améliorer votre expérience. Vous pouvez accepter, refuser ou personnaliser votre choix à tout moment.</p>
+    <div class="cookie-prefs" id="cookiePrefs" hidden>
+      <div class="cookie-pref">
+        <label class="switch"><input type="checkbox" checked disabled><span class="slider"></span></label>
+        <div><b>Strictement nécessaires</b> <span class="always">Toujours actifs</span><small>Requis pour le fonctionnement du Site (panier, compte, sécurité).</small></div>
+      </div>
+      <div class="cookie-pref">
+        <label class="switch"><input type="checkbox" id="ckPerf" checked><span class="slider"></span></label>
+        <div><b>Performance &amp; audience</b><small>Mesure anonymisée des visites et des pages vues.</small></div>
+      </div>
+      <div class="cookie-pref">
+        <label class="switch"><input type="checkbox" id="ckFunc" checked><span class="slider"></span></label>
+        <div><b>Fonctionnels</b><small>Préférences (langue, panier, favoris) et personnalisation.</small></div>
+      </div>
+      <div class="cookie-pref">
+        <label class="switch"><input type="checkbox" id="ckTarget"><span class="slider"></span></label>
+        <div><b>Ciblage publicitaire</b><small>Publicités pertinentes sur d'autres sites (13 mois max).</small></div>
+      </div>
+    </div>
     <div class="cookie-actions">
       <button class="btn btn-primary" data-cookie="all">Tout accepter</button>
       <button class="btn btn-outline" data-cookie="essential">Uniquement essentiels</button>
+      <button class="btn btn-outline" data-cookie="custom-toggle" id="cookieCustomBtn">Personnaliser</button>
+      <button class="btn btn-primary" data-cookie="custom" id="cookieSaveBtn" hidden>Enregistrer mes choix</button>
     </div>
   </div>`;
 
@@ -406,7 +426,17 @@
     banner.querySelectorAll("[data-cookie]").forEach(b => {
       b.addEventListener("click", () => {
         const choice = b.dataset.cookie;
-        store.set("cookies", { choice, date: new Date().toISOString(), essential: true, analytics: choice === "all" });
+        if (choice === "custom-toggle") {
+          const p = document.getElementById("cookiePrefs");
+          const s = document.getElementById("cookieSaveBtn");
+          p.hidden = !p.hidden; s.hidden = !s.hidden;
+          return;
+        }
+        let prefs;
+        if (choice === "all") prefs = { essential: true, analytics: true, functional: true, targeting: true };
+        else if (choice === "essential") prefs = { essential: true, analytics: false, functional: false, targeting: false };
+        else prefs = { essential: true, analytics: document.getElementById("ckPerf").checked, functional: document.getElementById("ckFunc").checked, targeting: document.getElementById("ckTarget").checked };
+        store.set("cookies", { choice, ...prefs, date: new Date().toISOString() });
         banner.classList.remove("show");
         showToast(choice === "all" ? "Tous les cookies acceptés" : "Préférences enregistrées");
       });

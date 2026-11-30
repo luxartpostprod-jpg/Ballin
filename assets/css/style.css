@@ -617,6 +617,20 @@ h3{font-size:1.35rem}
 .cookie-banner p{font-size:.85rem;color:var(--ink-soft);margin-bottom:18px}
 .cookie-actions{display:flex;gap:10px;flex-wrap:wrap}
 .cookie-actions .btn{padding:13px 24px;font-size:.62rem}
+/* panneau de préférences façon Bulgari : cases à cocher par catégorie */
+.cookie-prefs{margin-bottom:18px;border:1px solid var(--line);background:var(--soft-2)}
+.cookie-pref{display:flex;align-items:flex-start;gap:14px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cookie-pref:last-child{border-bottom:none}
+.cookie-pref b{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;display:block}
+.cookie-pref small{display:block;font-size:.75rem;color:var(--muted);margin-top:2px}
+.cookie-pref .always{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);border:1px solid var(--gold-deep);padding:2px 8px;margin-left:8px;vertical-align:middle}
+.switch{position:relative;flex:none;width:42px;height:24px;margin-top:2px}
+.switch input{opacity:0;width:0;height:0}
+.slider{position:absolute;inset:0;background:#D8D2C6;transition:.25s;cursor:pointer}
+.slider::before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:#fff;transition:.25s;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.switch input:checked + .slider{background:var(--gold-deep)}
+.switch input:checked + .slider::before{transform:translateX(18px)}
+.switch input:disabled + .slider{background:var(--gold-deep);opacity:.55;cursor:not-allowed}
 
 /* ---------- Toast ---------- */
 .toast{position:fixed;top:112px;right:26px;z-index:110;background:var(--ink);color:#fff;padding:15px 24px;font-size:.82rem;letter-spacing:.02em;opacity:0;transform:translateY(-10px);transition:all .4s var(--ease);pointer-events:none;max-width:340px;box-shadow:var(--shadow-lg);border-radius:2px}
