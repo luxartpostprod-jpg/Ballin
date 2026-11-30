@@ -180,7 +180,7 @@
       </div>
       <div class="footer-bottom">
         <span>© ${new Date().getFullYear()} BALLIN Paris — Tous droits réservés</span>
-        <span><a href="cgv.html">CGV</a> · <a href="politique-de-confidentialite.html">Confidentialité</a> · <a href="cookies.html">Cookies</a></span>
+        <span><a href="mentions-legales.html">Mentions légales</a> · <a href="cgv.html">CGV</a> · <a href="politique-de-confidentialite.html">Confidentialité</a> · <a href="cookies.html">Cookies</a></span>
       </div>
     </div>
   </footer>`;
