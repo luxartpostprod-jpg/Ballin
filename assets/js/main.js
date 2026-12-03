@@ -159,7 +159,6 @@
             <li><a href="showroom.html">Showroom</a></li>
             <li><a href="atelier.html">L'atelier</a></li>
             <li><a href="engagements.html">Nos engagements</a></li>
-            <li><a href="nos-pierres.html">Nos pierres &amp; diamants</a></li>
             <li><a href="sav.html">SAV &amp; mise à taille</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
