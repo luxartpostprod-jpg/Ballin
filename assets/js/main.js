@@ -409,8 +409,12 @@
   /* ---------- Reveal on scroll ---------- */
   let io;
   function observeReveals(scope) {
+    const els = (scope || document).querySelectorAll(".reveal:not(.in)");
+    if (!("IntersectionObserver" in window)) { els.forEach(el => el.classList.add("in")); return; }
     if (!io) io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
-    (scope || document).querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el));
+    els.forEach(el => io.observe(el));
+    /* sécurité : tout rendre visible même si l'observer ne se déclenche pas */
+    setTimeout(() => (scope || document).querySelectorAll(".reveal:not(.in)").forEach(el => el.classList.add("in")), 1500);
   }
   window.observeReveals = observeReveals;
 
