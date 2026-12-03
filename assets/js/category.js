@@ -14,13 +14,16 @@
 
     let base = isSub ? PRODUCTS.filter(p => p.sub === catId) : PRODUCTS.filter(p => p.cat === catId);
 
-    document.getElementById("catBanner").src = meta.banner;
-    document.getElementById("catTitle").textContent = meta.label;
-    document.getElementById("catBaseline").textContent =
+    const bannerEl = document.getElementById("catBanner");
+    if (bannerEl) bannerEl.src = meta.banner;
+    const titleEl = document.getElementById("catTitle");
+    if (titleEl) titleEl.textContent = meta.label;
+    const baseEl = document.getElementById("catBaseline");
+    if (baseEl) baseEl.textContent =
       isSub ? `${meta.label} d'exception, façonnés à la main à Paris.`
            : (CATEGORIES.find(c => c.id === catId).baseline || "");
-    document.getElementById("catBreadcrumb").innerHTML =
-      `<a href="index.html">Accueil</a> / <span>${meta.label}</span>`;
+    const crumb = document.getElementById("catBreadcrumb");
+    if (crumb) crumb.innerHTML = `<a href="index.html">Accueil</a> / <span>${meta.label}</span>`;
 
     /* Filtres dynamiques : métaux & pierres présents dans la catégorie */
     const metals = [...new Set(base.map(p => p.metal))];
@@ -31,12 +34,16 @@
     document.getElementById("fGems").innerHTML = gems.map(g =>
       `<label><input type="checkbox" data-f="gem" value="${g}"> ${gemLabel(g)}</label>`).join("");
 
-    /* Sous-navigation joaillerie */
+    /* Sous-navigation joaillerie (puces dans la barre de filtres) */
     if (catId === "joaillerie") {
       document.getElementById("subNav").innerHTML =
-        `<div class="fgroup"><div class="ftitle">Explorer</div>` +
-        SUBCATEGORIES.map(s => `<label><a href="${s.page}" style="font-size:.85rem">${s.label}</a></label>`).join("") + `</div>`;
+        SUBCATEGORIES.map(s => `<a class="chip-link" href="${s.page}">${s.label}</a>`).join("");
     }
+
+    /* Ferme les filtres d\u00e9pliants au clic ailleurs */
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".fdrop")) document.querySelectorAll(".fdrop[open]").forEach(d => d.removeAttribute("open"));
+    });
 
     const state = { price: [], metal: [], gem: [] };
 
