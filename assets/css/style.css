@@ -590,7 +590,7 @@ h3{font-size:1.35rem}
 
 .cat-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:72px 48px}
 .cat-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:44px 24px}
-.cat-grid .product-card .thumb{display:block;aspect-ratio:3/4;background:#F6F4F0;border:1px solid var(--line)}
+.cat-grid .product-card .thumb{display:block;aspect-ratio:4/5;background:#F7F7F7}
 .cat-grid .product-card .thumb img{object-fit:cover;padding:0}
 .cat-grid .product-card .thumb img{object-fit:cover;padding:0}
 .cat-grid .product-card .cat-tag{display:none}
