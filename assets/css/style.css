@@ -569,9 +569,16 @@ h3{font-size:1.35rem}
 }
 
 /* ---------- Filtres catégorie (barre horizontale façon Deloison) ---------- */
-/* ===== Option A : pages catégorie ===== */
-body[data-cat] .page-banner{min-height:70vh;align-items:center;text-align:center}
-body[data-cat] .page-banner .content{padding:120px 0 90px;max-width:760px;margin:0 auto}
+/* ===== Pages catégorie : design collection façon Deloison ===== */
+body[data-cat] .page-banner{min-height:0;align-items:center;text-align:center;background:var(--bg);border-bottom:1px solid var(--line)}
+body[data-cat] .page-banner .bg{display:none}
+body[data-cat] .page-banner::after{display:none}
+body[data-cat] .page-banner .content{padding:72px 0 44px;max-width:760px;margin:0 auto;color:var(--ink)}
+body[data-cat] .page-banner h1{color:var(--ink);font-size:clamp(2.2rem,4.5vw,3.4rem)}
+body[data-cat] .page-banner .lead{color:var(--ink-soft)}
+body[data-cat] .subnav-chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 8px}
+.chip-link{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--line);padding:9px 18px;transition:.25s}
+.chip-link:hover,.chip-link.active{border-color:var(--ink);background:var(--ink);color:#fff}
 body[data-cat] .filter-bar{position:sticky;top:0;z-index:55;background:var(--bg);margin:0 auto 40px;padding:16px 0}
 .trust-bar{background:var(--soft-2);border-bottom:1px solid var(--line)}
 .trust-bar-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:26px 0}

@@ -17,10 +17,20 @@
     document.getElementById("catBanner").src = meta.banner;
     document.getElementById("catTitle").textContent = meta.label;
 
-    /* Option A : bandeau de confiance sous le hero */
-    const banner = document.querySelector(".page-banner");
-    if (banner && !document.getElementById("trustBar")) {
-      banner.insertAdjacentHTML("afterend", `
+    /* Puces de sous-navigation (toutes les catégories) */
+    const chips = catId === "alliances"
+      ? `<a class="chip-link active" href="alliances.html">Toutes les alliances</a>
+         <a class="chip-link" href="alliances.html#femmes-classiques">Alliances femme classiques</a>
+         <a class="chip-link" href="alliances.html#hommes-classiques">Alliances homme classiques</a>`
+      : SUBCATEGORIES.map(s => `<a class="chip-link" href="${s.page}">${s.label}</a>`).join("");
+    const subNavEl = document.getElementById("subNav");
+    if (subNavEl) subNavEl.innerHTML = chips;
+
+    /* Bandeau de confiance en bas de page (comme Deloison) */
+    const grid = document.querySelector(".cat-grid") || document.querySelector("#grid");
+    const mountEl = grid ? grid.closest(".container") : document.querySelector(".page-banner");
+    if (mountEl && !document.getElementById("trustBar")) {
+      mountEl.insertAdjacentHTML("afterend", `
       <section class="trust-bar" id="trustBar">
         <div class="container trust-bar-row">
           <div class="trust-item"><span class="t-ico">✦</span><div><b>Livraison offerte</b><small>France &amp; Europe, colis suivi et assuré</small></div></div>
@@ -43,12 +53,6 @@
       `<label><input type="checkbox" data-f="metal" value="${m}"> ${METALS[m].label}</label>`).join("");
     document.getElementById("fGems").innerHTML = gems.map(g =>
       `<label><input type="checkbox" data-f="gem" value="${g}"> ${gemLabel(g)}</label>`).join("");
-
-    /* Sous-navigation joaillerie (puces dans la barre de filtres) */
-    if (catId === "joaillerie") {
-      document.getElementById("subNav").innerHTML =
-        SUBCATEGORIES.map(s => `<a class="chip-link" href="${s.page}">${s.label}</a>`).join("");
-    }
 
     /* Ferme les filtres d\u00e9pliants au clic ailleurs */
     document.addEventListener("click", e => {
