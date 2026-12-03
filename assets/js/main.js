@@ -144,7 +144,6 @@
         <div>
           <h4>Collections</h4>
           <ul>
-            <li><a href="joaillerie.html">Joaillerie</a></li>
             <li><a href="fiancailles.html">Fiançailles</a></li>
             <li><a href="alliances.html">Alliances</a></li>
             <li><a href="bagues.html">Bagues</a></li>
