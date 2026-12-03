@@ -16,6 +16,19 @@
 
     document.getElementById("catBanner").src = meta.banner;
     document.getElementById("catTitle").textContent = meta.label;
+
+    /* Option A : bandeau de confiance sous le hero */
+    const banner = document.querySelector(".page-banner");
+    if (banner && !document.getElementById("trustBar")) {
+      banner.insertAdjacentHTML("afterend", `
+      <section class="trust-bar" id="trustBar">
+        <div class="container trust-bar-row">
+          <div class="trust-item"><span class="t-ico">✦</span><div><b>Livraison offerte</b><small>France &amp; Europe, colis suivi et assuré</small></div></div>
+          <div class="trust-item"><span class="t-ico">∞</span><div><b>Garantie à vie</b><small>contre tout défaut de fabrication</small></div></div>
+          <div class="trust-item"><span class="t-ico">3×</span><div><b>Paiement 3× sans frais</b><small>avec Alma, 100 % sécurisé</small></div></div>
+        </div>
+      </section>`);
+    }
     document.getElementById("catBaseline").textContent =
       isSub ? `${meta.label} d'exception, façonnés à la main à Paris.`
            : (CATEGORIES.find(c => c.id === catId).baseline || "");
