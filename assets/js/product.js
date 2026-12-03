@@ -28,7 +28,8 @@
   function render() {
     const cat = CATEGORIES.find(c => c.id === p.cat);
     const sub = SUBCATEGORIES.find(c => c.id === p.sub);
-    document.getElementById("breadcrumb").innerHTML =
+    const crumb = document.getElementById("breadcrumb");
+    if (crumb) crumb.innerHTML =
       `<a href="index.html">Accueil</a> / <a href="${cat.page}">${cat.label}</a>` +
       (sub ? ` / <a href="${sub.page}">${sub.label}</a>` : "") + ` / <span>${p.name}</span>`;
 

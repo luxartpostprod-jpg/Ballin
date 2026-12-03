@@ -19,8 +19,8 @@
     document.getElementById("catBaseline").textContent =
       isSub ? `${meta.label} d'exception, façonnés à la main à Paris.`
            : (CATEGORIES.find(c => c.id === catId).baseline || "");
-    document.getElementById("catBreadcrumb").innerHTML =
-      `<a href="index.html">Accueil</a> / <span>${meta.label}</span>`;
+    const crumb = document.getElementById("catBreadcrumb");
+    if (crumb) crumb.innerHTML = `<a href="index.html">Accueil</a> / <span>${meta.label}</span>`;
 
     /* Filtres dynamiques : métaux & pierres présents dans la catégorie */
     const metals = [...new Set(base.map(p => p.metal))];
