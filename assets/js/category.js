@@ -14,9 +14,12 @@
 
     let base = isSub ? PRODUCTS.filter(p => p.sub === catId) : PRODUCTS.filter(p => p.cat === catId);
 
-    document.getElementById("catBanner").src = meta.banner;
-    document.getElementById("catTitle").textContent = meta.label;
-    document.getElementById("catBaseline").textContent =
+    const bannerEl = document.getElementById("catBanner");
+    if (bannerEl) bannerEl.src = meta.banner;
+    const titleEl = document.getElementById("catTitle");
+    if (titleEl) titleEl.textContent = meta.label;
+    const baseEl = document.getElementById("catBaseline");
+    if (baseEl) baseEl.textContent =
       isSub ? `${meta.label} d'exception, façonnés à la main à Paris.`
            : (CATEGORIES.find(c => c.id === catId).baseline || "");
     const crumb = document.getElementById("catBreadcrumb");

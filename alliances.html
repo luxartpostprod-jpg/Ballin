@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alliances — BALLIN Paris</title>
-<meta name="description" content="Découvrez la collection Alliances BALLIN Paris : haute joaillerie façonnée à la main, or éthique et diamants certifiés. Livraison offerte, garantie à vie.">
+<title>Alliances — Alliances femme &amp; homme en or 18 carats | BALLIN Paris</title>
+<meta name="description" content="Découvrez nos alliances en or 18 carats fabriquées à Paris : alliances classiques femme et homme, gravure offerte, livraison offerte, garantie à vie.">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,35 +14,41 @@
 <body data-cat="alliances">
 <div id="header"></div>
 
-<section class="page-banner">
-  <div class="bg"><img id="catBanner" src="" alt="" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'"></div>
-  <div class="container">
-    <div class="content">
-      <h1 id="catTitle"></h1>
-      <p class="lead" id="catBaseline"></p>
-    </div>
+<!-- ===== En-tête collection façon Deloison : titre centré + puces ===== -->
+<header class="collection-head">
+  <div class="container center">
+    <h1 id="catTitle">Alliances</h1>
+    <p class="lead" id="catBaseline" style="margin:10px auto 0"></p>
+    <nav class="subnav-chips" id="subNav" style="justify-content:center;margin-top:26px">
+      <a class="chip-link active" href="alliances.html">Toutes les alliances</a>
+      <a class="chip-link" href="alliances.html#femmes-classiques">Alliances femme classiques</a>
+      <a class="chip-link" href="alliances.html#hommes-classiques">Alliances homme classiques</a>
+    </nav>
   </div>
-</section>
+</header>
 
-<section class="section" style="padding-top:56px">
+<!-- ===== Barre d'outils : compteur + tri + filtres ===== -->
+<section class="collection-body">
   <div class="container">
-        <div class="filter-bar" id="filters">
+    <div class="filter-bar" id="filters">
       <div class="filter-bar-row">
         <span class="count" id="catCount"></span>
         <div class="filter-groups">
-          <details class="fdrop"><summary>Prix</summary>
+          <details class="fdrop"><summary>Filtres</summary>
             <div class="fgroup">
+              <b>Prix</b>
               <label><input type="checkbox" data-f="price" value="0-2000"> Moins de 2 000 €</label>
               <label><input type="checkbox" data-f="price" value="2000-5000"> 2 000 € – 5 000 €</label>
               <label><input type="checkbox" data-f="price" value="5000+"> Plus de 5 000 €</label>
+              <b style="margin-top:10px">Métal</b>
+              <div id="fMetals"></div>
+              <b style="margin-top:10px">Pierre</b>
+              <div id="fGems"></div>
+              <button class="link-u" id="clearFilters" style="margin-top:10px">Effacer</button>
             </div>
           </details>
-          <details class="fdrop"><summary>Métal</summary><div class="fgroup"><div id="fMetals"></div></div></details>
-          <details class="fdrop"><summary>Pierre</summary><div class="fgroup"><div id="fGems"></div></div></details>
-          <span id="subNav" class="subnav-chips"></span>
-          <button class="link-u" id="clearFilters">Effacer</button>
         </div>
-        <label class="sort-wrap">Trier :
+        <label class="sort-wrap">Trier par :
           <select id="sortSel">
             <option value="default">Nouveautés</option>
             <option value="asc">Prix croissant</option>
@@ -51,20 +57,38 @@
         </label>
       </div>
     </div>
+
     <div class="cat-grid" id="grid"></div>
+
+    <!-- ===== Découvrez aussi ===== -->
+    <div class="also">
+      <h2>Découvrez aussi nos autres créations</h2>
+      <ul>
+        <li><a href="fiancailles.html">Bagues de fiançailles</a></li>
+        <li><a href="joaillerie.html">Joaillerie</a></li>
+        <li><a href="bagues.html">Bagues</a></li>
+        <li><a href="nos-pierres.html">Nos pierres &amp; diamants</a></li>
+      </ul>
+    </div>
+
+    <!-- ===== Texte SEO ===== -->
+    <div class="legal-body collection-seo">
+      <h2>Comment choisir son alliance en or 18 carats ?</h2>
+      <p>Choisir une alliance est avant tout une question de goût et de style de vie. De l'alliance classique intemporelle aux lignes plus contemporaines, nos créations se déclinent en modèles épurés ou sublimés par l'éclat des diamants. Pensez au confort au quotidien, à la largeur de l'anneau, à la finition de l'or et à l'harmonie avec votre bague de fiançailles si vous souhaitez les porter ensemble.</p>
+      <h2>Pourquoi choisir une alliance classique tout or ?</h2>
+      <p>Une alliance classique séduit par ses lignes épurées et son élégance intemporelle. Sans pierres, elle met en valeur la couleur de l'or et la finition de l'anneau — polie, mate ou texturée. La gravure intérieure est offerte chez BALLIN Paris.</p>
+      <h2>Peut-on échanger son alliance après l'achat ?</h2>
+      <p>Oui : droit de rétractation de 14 jours (remboursement) et échange sous 30 jours, hors créations sur mesure. Voir notre page <a href="livraison-retours.html">Livraison &amp; retours</a>.</p>
+    </div>
   </div>
 </section>
 
-<!-- ================= CTA SUR-MESURE ================= -->
-<section class="edito cat-edito">
-  <img class="bg" src="assets/img/pages/atelier.jpg" alt="Création sur-mesure" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
-  <div class="container">
-    <div class="content reveal">
-      <p class="eyebrow">Sur-mesure</p>
-      <h2>Cette pièce n'existe pas encore ? <em>Créons-la ensemble.</em></h2>
-      <p class="lead">Rendez-vous privé avec nos conseillers : choix de la pierre, du métal, gravure offerte.</p>
-      <a class="link-u light" href="contact.html">Prendre rendez-vous</a>
-    </div>
+<!-- ===== Bandeau de confiance ===== -->
+<section class="trust-bar" id="trustBar">
+  <div class="container trust-bar-row">
+    <div class="trust-item"><span class="t-ico">✦</span><div><b>Livraison offerte</b><small>France &amp; Europe, colis suivi et assuré</small></div></div>
+    <div class="trust-item"><span class="t-ico">∞</span><div><b>Garantie à vie</b><small>contre tout défaut de fabrication</small></div></div>
+    <div class="trust-item"><span class="t-ico">3×</span><div><b>Paiement 3× sans frais</b><small>avec Alma, 100 % sécurisé</small></div></div>
   </div>
 </section>
 
@@ -74,6 +98,5 @@
 <script src="assets/js/data.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/category.js"></script>
-
 </body>
 </html>
