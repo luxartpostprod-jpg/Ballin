@@ -727,19 +727,19 @@ h3{font-size:1.35rem}
 }
 
 /* Pages légales : aération des titres et textes */
-.section.legal h2{margin-top:56px}
-.section.legal h2:first-child{margin-top:0}
-.section.legal h3{margin-top:36px}
-.section.legal p{margin-bottom:20px;line-height:1.8}
-.section.legal ul{margin:0 0 20px 18px;line-height:1.8}
-.section.legal ul li{margin-bottom:8px}
-.section.legal .callout{margin:28px 0}
-.section.legal .feature{margin-bottom:56px}
-.section.legal .pillars{margin-bottom:64px}
-.section.legal .divider{margin:56px auto}
-.section.legal h3 + p, .section.legal h2 + p{margin-top:14px}
-.section.legal p b, .section.legal h3 b{letter-spacing:.02em}
-.section.legal h3{font-size:1.2rem}
+.legal-body h2{margin-top:56px}
+.legal-body h2:first-child{margin-top:0}
+.legal-body h3{margin-top:36px}
+.legal-body p{margin-bottom:20px;line-height:1.8}
+.legal-body ul{margin:0 0 20px 18px;line-height:1.8}
+.legal-body ul li{margin-bottom:8px}
+.legal-body .callout{margin:28px 0}
+.legal-body .feature{margin-bottom:56px}
+.legal-body .pillars{margin-bottom:64px}
+.legal-body .divider{margin:56px auto}
+.legal-body h3 + p, .legal-body h2 + p{margin-top:14px}
+.legal-body p b, .legal-body h3 b{letter-spacing:.02em}
+.legal-body h3{font-size:1.2rem}
 
 /* FAQ accordéon */
 .faq-cat{font-family:var(--serif);font-size:1.3rem;margin:34px 0 10px;color:var(--ink)}
