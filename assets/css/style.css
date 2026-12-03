@@ -243,7 +243,7 @@ h3{font-size:1.35rem}
 .dark .link-u:hover{opacity:.6}
 
 .best-grid{gap:20px}
-.best-grid .product-card .thumb{aspect-ratio:4/3}
+.best-grid .product-card .thumb{aspect-ratio:1/1}
 
 .mosaic{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:360px;gap:22px;max-width:1060px;margin:0 auto}
 .m-tile{position:relative;overflow:hidden;display:block;background:#221E19}
@@ -569,36 +569,11 @@ h3{font-size:1.35rem}
 }
 
 /* ---------- Filtres catégorie (barre horizontale façon Deloison) ---------- */
-/* ===== Pages catégorie : design collection façon Deloison ===== */
-body[data-cat] .page-banner{min-height:0;align-items:center;text-align:center;background:var(--bg);border-bottom:1px solid var(--line)}
-body[data-cat] .page-banner .bg{display:none}
-body[data-cat] .page-banner::after{display:none}
-body[data-cat] .page-banner .content{padding:72px 0 44px;max-width:760px;margin:0 auto;color:var(--ink)}
-body[data-cat] .page-banner h1{color:var(--ink);font-size:clamp(2.2rem,4.5vw,3.4rem)}
-body[data-cat] .page-banner .lead{color:var(--ink-soft)}
-body[data-cat] .subnav-chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 8px}
-.chip-link{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--line);padding:9px 18px;transition:.25s}
-.chip-link:hover,.chip-link.active{border-color:var(--ink);background:var(--ink);color:#fff}
-body[data-cat] .filter-bar{position:sticky;top:0;z-index:55;background:var(--bg);margin:0 auto 40px;padding:16px 0}
-.trust-bar{background:var(--soft-2);border-bottom:1px solid var(--line)}
-.trust-bar-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:26px 0}
-.trust-item{display:flex;align-items:center;gap:16px;justify-content:center}
-.trust-item .t-ico{font-family:var(--serif);font-size:1.7rem;color:var(--gold-deep);font-style:italic}
-.trust-item b{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
-.trust-item small{color:var(--muted);font-size:.78rem}
-/* Grille façon Deloison : 4 colonnes, vignettes blanches carrées, produit centré */
-.cat-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:48px 24px}
-.cat-grid .product-card .thumb{aspect-ratio:1/1;background:#fff;border:1px solid var(--line)}
-.cat-grid .product-card .thumb img{object-fit:contain;padding:10%}
-.cat-grid .product-card .short{display:block;max-width:34ch;margin:0 auto}
-.cat-grid .product-card .info{gap:8px;padding-top:20px}
-
+.cat-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}
+.cat-grid .product-card .thumb{aspect-ratio:1/1}
 .cat-grid .product-card .cat-tag{display:none}
-.cat-grid .product-card h3{font-size:1rem}
-.cat-grid .product-card h3{font-family:var(--sans);font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
-.cat-grid .product-card .price{font-family:var(--sans);font-size:.82rem;color:var(--muted);letter-spacing:.04em}
-.cat-grid .product-card .price-label{font-family:var(--sans);font-size:.72rem;color:var(--muted);letter-spacing:.08em}
-.product-card .price-label{display:none}
+.cat-grid .product-card h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500}
+.cat-grid .product-card .price{font-family:var(--sans);font-size:.8rem;color:var(--muted);letter-spacing:.04em}
 @media (max-width:1020px){ .cat-grid{grid-template-columns:repeat(3,1fr)} }
 @media (max-width:760px){ .cat-grid{grid-template-columns:repeat(2,1fr);gap:26px 14px} }
 .filter-bar{margin:40px auto 40px;max-width:1180px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}

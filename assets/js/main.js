@@ -380,8 +380,7 @@
       <div class="info">
         <span class="cat-tag">${labelOf(p.cat)}${p.sub ? " · " + labelOf(p.sub) : ""}</span>
         <h3><a href="produit.html?id=${p.id}">${p.name}</a></h3>
-        <p class="short">${p.short}</p>
-        <span class="price"><span class="price-label">Prix de vente&nbsp;</span>${fmt(p.price)}</span>
+        <span class="price">${fmt(p.price)}</span>
       </div>
     </article>`;
   };
