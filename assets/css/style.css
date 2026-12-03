@@ -570,15 +570,15 @@ h3{font-size:1.35rem}
 
 /* ---------- Filtres catégorie (barre horizontale façon Deloison) ---------- */
 /* ===== Fiançailles : style Louis Vuitton (minimal) ===== */
-body[data-cat="fiancailles"] .collection-head{padding:56px 0 4px}
-body[data-cat="fiancailles"] .collection-head h1{font-family:var(--sans);font-weight:400;font-size:1.05rem;letter-spacing:.32em;text-transform:uppercase}
-body[data-cat="fiancailles"] .subnav-chips{margin-top:18px}
-body[data-cat="fiancailles"] .chip-link{border:none;padding:8px 14px;color:var(--muted)}
-body[data-cat="fiancailles"] .chip-link.active{background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
-body[data-cat="fiancailles"] .cat-grid{grid-template-columns:repeat(4,1fr);gap:40px 20px;max-width:1360px}
-body[data-cat="fiancailles"] .product-card .thumb{aspect-ratio:3/4;background:#F6F6F6;border:none}
-body[data-cat="fiancailles"] .product-card .info{padding-top:14px}
-body[data-cat="fiancailles"] .product-card h3{font-size:.72rem;letter-spacing:.22em}
+body[data-cat] .collection-head{padding:56px 0 4px}
+body[data-cat] .collection-head h1{font-family:var(--sans);font-weight:400;font-size:1.05rem;letter-spacing:.32em;text-transform:uppercase}
+body[data-cat] .subnav-chips{margin-top:18px}
+body[data-cat] .chip-link{border:none;padding:8px 14px;color:var(--muted)}
+body[data-cat] .chip-link.active{background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+body[data-cat] .cat-grid{grid-template-columns:repeat(4,1fr);gap:40px 20px;max-width:1360px}
+body[data-cat] .product-card .thumb{aspect-ratio:3/4;background:#F6F6F6;border:none}
+body[data-cat] .product-card .info{padding-top:14px}
+body[data-cat] .product-card h3{font-size:.72rem;letter-spacing:.22em}
 
 /* ===== Page collection façon Deloison ===== */
 .collection-head{padding:64px 0 8px;text-align:center}
