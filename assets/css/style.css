@@ -726,6 +726,18 @@ h3{font-size:1.35rem}
   .form-card{padding:30px 22px}
 }
 
+/* Pages légales : aération des titres et textes */
+.section.legal h2{margin-top:56px}
+.section.legal h2:first-child{margin-top:0}
+.section.legal h3{margin-top:36px}
+.section.legal p{margin-bottom:20px;line-height:1.8}
+.section.legal ul{margin:0 0 20px 18px;line-height:1.8}
+.section.legal ul li{margin-bottom:8px}
+.section.legal .callout{margin:28px 0}
+.section.legal .feature{margin-bottom:56px}
+.section.legal .pillars{margin-bottom:64px}
+.section.legal .divider{margin:56px auto}
+
 /* FAQ accordéon */
 .faq-cat{font-family:var(--serif);font-size:1.3rem;margin:34px 0 10px;color:var(--ink)}
 .faq-cat:first-child{margin-top:0}
