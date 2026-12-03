@@ -737,6 +737,9 @@ h3{font-size:1.35rem}
 .section.legal .feature{margin-bottom:56px}
 .section.legal .pillars{margin-bottom:64px}
 .section.legal .divider{margin:56px auto}
+.section.legal h3 + p, .section.legal h2 + p{margin-top:14px}
+.section.legal p b, .section.legal h3 b{letter-spacing:.02em}
+.section.legal h3{font-size:1.2rem}
 
 /* FAQ accordéon */
 .faq-cat{font-family:var(--serif);font-size:1.3rem;margin:34px 0 10px;color:var(--ink)}
