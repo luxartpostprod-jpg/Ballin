@@ -569,22 +569,6 @@ h3{font-size:1.35rem}
 }
 
 /* ---------- Filtres catégorie (barre horizontale façon Deloison) ---------- */
-/* ===== Fiche produit façon Deloison : image géante centrée, infos centrées ===== */
-.pdp{padding:48px 0 80px}
-.pdp-grid{grid-template-columns:1fr !important;max-width:640px;margin:0 auto;gap:40px !important}
-.gallery-main{background:#fff;border:1px solid var(--line)}
-.gallery-main img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
-.thumbs{justify-content:center}
-.view-tabs{justify-content:center}
-.pdp-sticky{position:static !important;border-left:none !important;padding-left:0 !important;text-align:center}
-.pdp-info .cat-tag{margin-bottom:10px}
-.pdp-info h1{font-size:clamp(1.8rem,3vw,2.4rem)}
-.pdp-price{font-size:1.3rem}
-.pdp-short{max-width:46ch;margin:0 auto}
-.opt-group{text-align:left;max-width:420px;margin:0 auto 16px}
-.buy-row{max-width:420px;margin:0 auto}
-.pdp-rating,.card-note{display:none}
-
 /* ===== Page collection façon Deloison ===== */
 .collection-head{padding:64px 0 8px;text-align:center}
 .collection-head h1{font-size:clamp(2.2rem,4.5vw,3.4rem)}
