@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Démo mise en page produit — style fiche LV (comparaison)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+/* ===== Page démo façon fiche produit LV ===== */
+.lv-pdp{display:grid;grid-template-columns:1.15fr .85fr;max-width:1400px;margin:0 auto;gap:0;align-items:start;padding-top:24px}
+.lv-gallery{display:flex;flex-direction:column;gap:16px}
+.lv-gallery .main{background:#F7F7F7;aspect-ratio:4/5;overflow:hidden}
+.lv-gallery .main img{width:100%;height:100%;object-fit:contain;padding:4%;display:block}
+.lv-gallery .sub{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lv-gallery .sub div{background:#F7F7F7;aspect-ratio:4/5;overflow:hidden}
+.lv-gallery .sub img{width:100%;height:100%;object-fit:contain;padding:4%}
+.lv-panel{position:sticky;top:80px;padding:48px 56px;border-left:1px solid var(--line)}
+.lv-panel .eyebrow{font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.lv-panel h1{font-family:var(--sans);font-weight:400;font-size:1rem;letter-spacing:.28em;text-transform:uppercase;margin:14px 0 6px}
+.lv-panel .desc{color:var(--ink-soft);font-size:.9rem;line-height:1.7;margin:14px 0}
+.lv-panel .price{font-family:var(--serif);font-size:1.4rem;margin:18px 0 28px}
+.lv-panel .btn{width:100%;padding:16px}
+.lv-note{font-size:.72rem;color:var(--muted);margin-top:16px;text-align:center}
+.lv-acc{margin-top:32px;border-top:1px solid var(--line)}
+.lv-acc details{border-bottom:1px solid var(--line);padding:16px 0;font-size:.85rem}
+.lv-acc summary{cursor:pointer;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+@media (max-width:900px){ .lv-pdp{grid-template-columns:1fr} .lv-panel{position:static;border-left:none;padding:24px} }
+</style>
+</head>
+<body>
+<div id="header"></div>
+
+<main class="lv-pdp">
+  <!-- Grandes images à gauche, empilées comme LV -->
+  <div class="lv-gallery">
+    <div class="main"><img src="assets/img/products/collier-goutte.jpg?v=6" alt="Collier pendentif « Goutte d'Or »"></div>
+    <div class="sub">
+      <div><img src="assets/img/products/collier-riviere.jpg?v=6" alt="Détail 1"></div>
+      <div><img src="assets/img/products/collier-ras-perle.jpg?v=6" alt="Détail 2"></div>
+    </div>
+  </div>
+
+  <!-- Panneau achat à droite, sticky -->
+  <aside class="lv-panel">
+    <p class="eyebrow">Joaillerie · Colliers</p>
+    <h1>Collier pendentif « Goutte d'Or »</h1>
+    <p class="desc">Pendentif goutte serti d'une pierre fine sur chaîne fine en or 18k recyclé poinçonné. Fabrication artisanale à Paris, diamant ou pierre certifié(e), gravure offerte.</p>
+    <p class="price">À partir de 890&nbsp;€</p>
+    <button class="btn btn-primary">Ajouter au panier</button>
+    <p class="lv-note">Livraison offerte · Garantie à vie · Paiement en 3× sans frais</p>
+    <div class="lv-acc">
+      <details><summary>Détails &amp; matériaux</summary><p style="margin-top:10px">Or 18k recyclé (poinçon tête de chien), chaîne 42&nbsp;cm réglable, fermoir ressort.</p></details>
+      <details><summary>Livraison &amp; retours</summary><p style="margin-top:10px">Expédition sous 48&nbsp;h offerte en France &amp; Europe, retour gratuit sous 30&nbsp;jours.</p></details>
+      <details><summary>Garantie</summary><p style="margin-top:10px">Garantie à vie contre tout défaut de fabrication, réparations certifiées atelier.</p></details>
+    </div>
+  </aside>
+</main>
+
+<div id="footer"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
