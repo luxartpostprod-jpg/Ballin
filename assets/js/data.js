@@ -67,6 +67,11 @@ const PRODUCTS = [
   { id: "alliance-eternite-diamants", name: "Alliance « Éternité » diamants", cat: "alliances", sub: "bagues",
     price: 2850, badge: null, metal: "blanc", gem: "diamant", model3d: "alliance_pave",
     img: "assets/img/products/alliance-eternite-diamants.jpg?v=6",
+    gallery: [
+      "assets/img/products/alliance-eternite-diamants.jpg?v=6",
+      "assets/img/products/alliance-eternite-diamants-2.jpg?v=6",
+      "assets/img/products/alliance-eternite-diamants-3.jpg?v=6"
+    ],
     short: "Alliance full pavé de diamants sur tout le tour — le symbole absolu de l'éternité.",
     desc: "Version pavée de notre alliance « Éternité » : 2,10 ct de diamants taille brillant sertis sur tout le tour de l'anneau, en or blanc 18 ct rhodié. Aucun espace, aucune ombre : un cercle continu de lumière. À noter : les alliances full pavé ne peuvent pas être redimensionnées.",
     details: ["Or blanc 18 ct rhodié", "Diamants taille brillant, 2,10 ct au total", "Serti pavé sur 360°", "Certificats GIA", "Non redimensionnable (modèle serti 360°)"],

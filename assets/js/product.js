@@ -39,6 +39,14 @@
     updatePriceUI();
     document.getElementById("pdpShort").textContent = p.short;
 
+    /* Galerie façon LV : grandes photos 4:5 empilées verticalement si dispo */
+    if (p.gallery && p.gallery.length > 1) {
+      document.getElementById("viewTabs").style.display = "none";
+      document.getElementById("galleryMain").style.aspectRatio = "auto";
+      document.getElementById("galleryMain").innerHTML = p.gallery.map((g, i) =>
+        `<div class="gallery-stack-item"><img src="${g}" alt="${p.name} — vue ${i + 1}" loading="lazy"></div>`).join("");
+      document.getElementById("thumbs").innerHTML = "";
+    } else {
     /* Galerie : 2 vues 2D + vue 3D */
     const tabs = document.getElementById("viewTabs");
     tabs.innerHTML = `
@@ -66,6 +74,7 @@
     }
     tabs.addEventListener("click", e => { const t = e.target.closest(".view-tab"); if (t) showView(t.dataset.view); });
     document.getElementById("thumbs").addEventListener("click", e => { const t = e.target.closest(".thumb"); if (t) showView(t.dataset.view); });
+    }
 
     /* Métal — déroulant à flèche comme Taille/Gravure, lignes avec prix façon Deloison */
     const metals = Object.keys(METALS).filter(m => m === p.metal || ["or", "blanc", "rose", "platine"].includes(m));

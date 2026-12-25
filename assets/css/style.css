@@ -389,6 +389,10 @@ h3{font-size:1.35rem}
 .gallery-main{position:relative;background:#F7F7F7;aspect-ratio:4/5;overflow:hidden;border:none;border-radius:0}
 .gallery-main img,.gallery-main canvas{width:100%;height:100%;object-fit:contain;display:block;padding:6%}
 .gallery-main canvas{cursor:grab}
+/* Galerie empilée façon LV : grandes photos 4:5 les unes sous les autres */
+.gallery-stack-item{background:#F7F7F7;aspect-ratio:4/5;overflow:hidden;margin-bottom:16px}
+.gallery-stack-item:last-child{margin-bottom:0}
+.gallery-stack-item img{width:100%;height:100%;object-fit:contain;padding:4%;display:block}
 .gallery-main canvas:active{cursor:grabbing}
 .view-tabs{display:flex;justify-content:center;gap:30px;border-bottom:1px solid var(--line);background:transparent}
 .view-tab{padding:13px 2px;background:none;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);border:none;transition:color .25s}
