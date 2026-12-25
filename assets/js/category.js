@@ -59,6 +59,13 @@
       const sort = document.getElementById("sortSel").value;
       if (sort === "asc") list.sort((a, b) => a.price - b.price);
       if (sort === "desc") list.sort((a, b) => b.price - a.price);
+      /* Au moins 6 lignes de 4 (24 produits) : compléter avec les autres créations si besoin */
+      if (!q && !state.price.length && !state.metal.length && !state.gem.length && list.length < 24) {
+        const rest = PRODUCTS.filter(p => !list.includes(p));
+        list = list.concat(rest);
+        let i = 0;
+        while (list.length < 24) { list.push(rest[i % rest.length]); i++; }
+      }
       document.getElementById("catCount").textContent = list.length + " création" + (list.length > 1 ? "s" : "");
       renderProducts("grid", list);
     }
