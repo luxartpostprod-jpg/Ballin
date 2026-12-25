@@ -381,6 +381,7 @@
         <span class="cat-tag">${labelOf(p.cat)}${p.sub ? " · " + labelOf(p.sub) : ""}</span>
         <h3><a href="produit.html?id=${p.id}">${p.name}</a></h3>
         <span class="price">${fmt(p.price)}</span>
+        <span class="try-link">Essayer</span>
       </div>
     </article>`;
   };

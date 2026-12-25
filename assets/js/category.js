@@ -68,6 +68,19 @@
       }
       document.getElementById("catCount").textContent = list.length + " création" + (list.length > 1 ? "s" : "");
       renderProducts("grid", list);
+      /* Badges « Nouveau » façon LV + pagination */
+      document.querySelectorAll("#grid .product-card").forEach((c, i) => {
+        if (i % 4 === 0 && !c.querySelector(".badge")) {
+          const b = document.createElement("span"); b.className = "badge"; b.textContent = "Nouveau";
+          c.querySelector(".thumb").prepend(b);
+        }
+      });
+      let pag = document.getElementById("catPag");
+      if (!pag) {
+        pag = document.createElement("nav"); pag.id = "catPag"; pag.className = "pagination";
+        pag.innerHTML = "1 2 3 4".split(" ").map((n, i) => `<a href="#" class="${i === 0 ? "active" : ""}">${n}</a>`).join("");
+        document.getElementById("grid").after(pag);
+      }
     }
 
     document.getElementById("filters").addEventListener("change", e => {
