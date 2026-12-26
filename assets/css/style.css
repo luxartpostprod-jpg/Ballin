@@ -599,16 +599,16 @@ h3{font-size:1.35rem}
 .trust-item small{color:var(--muted);font-size:.78rem}
 
 .cat-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:72px 48px}
-/* Grille façon Maison Deloison : 4 col, grandes vignettes blanches, petits écarts, textes fins collés sous la photo */
-.cat-grid{max-width:1600px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:28px 16px}
-.cat-grid .product-card .thumb{aspect-ratio:1/1;background:transparent;border:none;overflow:hidden}
+/* Grille façon référence Deloison : 3 colonnes, vignette carrée blanche à fine bordure grise, texte fin aligné à GAUCHE sous la photo */
+.cat-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+.cat-grid .product-card .thumb{aspect-ratio:1/1;background:#fff;border:1px solid #e5e2dc;overflow:hidden}
 .cat-grid .product-card .thumb img{object-fit:contain;padding:0;transition:none !important}
 .cat-grid .product-card .thumb:hover img{transform:none !important}
-.cat-grid .product-card .info{padding:10px 4px 0;text-align:center}
-.cat-grid .product-card h3{font-family:var(--sans);font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;font-weight:300;color:var(--ink)}
-.cat-grid .product-card .short{display:block;font-size:.64rem;color:var(--muted);margin-top:5px;font-weight:300;letter-spacing:.03em}
-.cat-grid .product-card .price{display:block;font-size:.68rem;color:var(--ink);margin-top:5px;font-weight:300;letter-spacing:.06em}
-.cat-grid .product-card .price::before{content:"Prix de vente ";letter-spacing:.14em;text-transform:uppercase;font-size:.46rem;margin-right:5px;color:var(--muted)}
+.cat-grid .product-card .info{padding:12px 2px 0;text-align:left}
+.cat-grid .product-card h3{font-family:var(--sans);font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:300;color:#1a1a1a}
+.cat-grid .product-card .short{display:none}
+.cat-grid .product-card .price{display:block;font-size:.7rem;color:#555;margin-top:5px;font-weight:300;letter-spacing:.05em}
+.cat-grid .product-card .price::before{content:"Prix de vente ";letter-spacing:.12em;text-transform:uppercase;font-size:.48rem;margin-right:5px;color:#999}
 .cat-grid .product-card .cat-tag{display:none}
 .cat-grid .try-link{display:none}
 .cat-grid .product-card .wish{display:none !important}
