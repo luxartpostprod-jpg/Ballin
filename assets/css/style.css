@@ -606,7 +606,7 @@ h3{font-size:1.35rem}
 .cat-grid .product-card .thumb:hover img{transform:none !important}
 .cat-grid .product-card .info{padding:16px 8px 0;text-align:center}
 .cat-grid .product-card h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:400;color:var(--ink)}
-.cat-grid .product-card .price{display:block;font-size:.78rem;color:var(--muted);margin-top:6px;font-weight:300;letter-spacing:.06em}
+.cat-grid .product-card .price{display:block;font-size:.78rem;color:var(--ink);margin-top:6px;font-weight:300;letter-spacing:.06em}
 .cat-grid .product-card .price::before{content:"Prix de vente ";letter-spacing:.14em;text-transform:uppercase;font-size:.54rem;margin-right:6px}
 .cat-grid .product-card .short{display:block;font-size:.72rem;color:var(--muted);margin-top:6px;font-weight:300}
 .cat-grid .product-card .cat-tag{display:none}
