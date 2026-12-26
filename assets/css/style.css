@@ -600,7 +600,7 @@ h3{font-size:1.35rem}
 
 .cat-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:72px 48px}
 /* Grille façon référence Deloison : 3 colonnes, vignette carrée blanche à fine bordure grise, texte fin aligné à GAUCHE sous la photo */
-.cat-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+.cat-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}
 .cat-grid .product-card .thumb{aspect-ratio:1/1;background:#fff;border:1px solid #e5e2dc;overflow:hidden}
 .cat-grid .product-card .thumb img{object-fit:contain;padding:0;transition:none !important}
 .cat-grid .product-card .thumb:hover img{transform:none !important}
