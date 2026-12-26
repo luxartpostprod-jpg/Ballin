@@ -799,3 +799,6 @@ details.faq-item a{color:var(--gold-deep);text-decoration:underline}
 
 /* Badges retirés : seul le coeur favoris reste, dans la photo */
 .product-card .badge{display:none !important}
+
+/* Pas de coeur sur les vignettes catégorie (comme Deloison) */
+.cat-grid .product-card .wish{display:none !important}
