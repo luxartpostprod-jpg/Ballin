@@ -386,11 +386,11 @@ h3{font-size:1.35rem}
 .pdp-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:84px;align-items:start}
 .pdp > .container > .breadcrumb{margin-bottom:30px}
 .gallery{position:sticky;top:185px}
-.gallery-main{position:relative;background:#F7F7F7;aspect-ratio:4/5;overflow:hidden;border:none;border-radius:0}
+.gallery-main{position:relative;background:#fff;aspect-ratio:4/5;overflow:hidden;border:none;border-radius:0}
 .gallery-main img,.gallery-main canvas{width:100%;height:100%;object-fit:contain;display:block;padding:6%}
 .gallery-main canvas{cursor:grab}
 /* Galerie empilée façon LV : grandes photos 4:5 les unes sous les autres */
-.gallery-stack-item{background:#F7F7F7;aspect-ratio:4/5;overflow:hidden;margin-bottom:16px}
+.gallery-stack-item{background:#fff;aspect-ratio:4/5;overflow:hidden;margin-bottom:16px}
 .gallery-stack-item:last-child{margin-bottom:0}
 .gallery-stack-item img{width:100%;height:100%;object-fit:contain;padding:4%;display:block}
 .gallery-main canvas:active{cursor:grabbing}
@@ -399,7 +399,7 @@ h3{font-size:1.35rem}
 .view-tab:hover{color:var(--ink)}
 .view-tab.active{color:var(--ink);text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--gold)}
 .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.thumb{width:100%;height:auto;aspect-ratio:4/5;overflow:hidden;border:none;cursor:pointer;opacity:.85;background:#F7F7F7;transition:opacity .25s}
+.thumb{width:100%;height:auto;aspect-ratio:4/5;overflow:hidden;border:none;cursor:pointer;opacity:.85;background:#fff;transition:opacity .25s}
 .thumb img{width:100%;height:100%;object-fit:contain;padding:6%}
 .thumb:hover{opacity:1}
 .thumb.active{opacity:1;border-color:var(--ink)}
@@ -548,7 +548,7 @@ h3{font-size:1.35rem}
 /* ---------- Recommandations PDP ---------- */
 /* Vous aimerez aussi : carrousel-like 4 colonnes, vignettes 3:4 fond clair */
 .related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 20px;max-width:1280px;margin:0 auto}
-.related-grid .product-card .thumb{aspect-ratio:3/4;background:#F6F6F6;border:none}
+.related-grid .product-card .thumb{aspect-ratio:3/4;background:#fff;border:none}
 .related-grid .product-card .thumb img{object-fit:cover}
 .related-grid .product-card .cat-tag{display:none}
 .related-grid .product-card .info{padding-top:14px;text-align:left}
@@ -614,7 +614,7 @@ h3{font-size:1.35rem}
 .pagination{display:flex;justify-content:center;gap:18px;padding:36px 0 10px;font-size:.75rem}
 .pagination a{color:var(--muted);text-decoration:none}
 .pagination a.active{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
-.cat-grid .product-card .thumb{display:block;aspect-ratio:3/4;background:#F6F6F6;border:none}
+.cat-grid .product-card .thumb{display:block;aspect-ratio:3/4;background:#fff;border:none}
 .cat-grid .product-card .thumb img{object-fit:contain;padding:8%}
 .cat-grid .product-card .cat-tag{display:none}
 .cat-grid .product-card h3{font-family:var(--sans);font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
@@ -796,3 +796,6 @@ details.faq-item summary::after{content:"+";font-size:1.3rem;color:var(--gold-de
 details.faq-item[open] summary::after{transform:rotate(45deg)}
 details.faq-item div{padding:0 4px 22px;color:var(--ink-soft);font-size:.95rem;line-height:1.6}
 details.faq-item a{color:var(--gold-deep);text-decoration:underline}
+
+/* Badges retirés : seul le coeur favoris reste, dans la photo */
+.product-card .badge{display:none !important}
