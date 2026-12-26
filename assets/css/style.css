@@ -177,7 +177,7 @@ h3{font-size:1.35rem}
 .product-card:hover .thumb img{transform:scale(1.07)}
 .badge{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(4px);font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;padding:7px 12px;color:var(--ink);z-index:2}
 .badge.gold{background:var(--ink);color:#fff}
-.wish{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;transition:all .25s;z-index:2}
+.wish{position:absolute;top:10px;left:10px;right:auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;transition:all .25s;z-index:2}
 .wish svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:1.6;filter:drop-shadow(0 1px 4px rgba(0,0,0,.5));transition:all .2s}
 .wish:hover{background:rgba(255,255,255,.92);transform:scale(1.1)}
 .wish:hover svg{stroke:var(--ink);filter:none}
@@ -600,7 +600,7 @@ h3{font-size:1.35rem}
 
 .cat-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:72px 48px}
 /* Grille façon Maison Deloison : 4 col, vignette blanche carrée, texte CENTRÉ sous la photo, typo fine */
-.cat-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:56px 28px}
+.cat-grid{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:64px 32px}
 .cat-grid .product-card .thumb{aspect-ratio:1/1;background:transparent;border:none;overflow:hidden}
 .cat-grid .product-card .thumb img{object-fit:contain;padding:0;transition:none !important}
 .cat-grid .product-card .thumb:hover img{transform:none !important}
