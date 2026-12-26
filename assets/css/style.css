@@ -599,14 +599,16 @@ h3{font-size:1.35rem}
 .trust-item small{color:var(--muted);font-size:.78rem}
 
 .cat-grid{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:72px 48px}
-/* Grille façon Deloison (collections) : 4 colonnes, vignette blanche, texte dessous */
-.cat-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:48px 28px}
-.cat-grid .product-card .thumb{aspect-ratio:1/1;background:#fff;border:1px solid var(--line)}
-.cat-grid .product-card .thumb img{object-fit:contain;padding:10%}
-.cat-grid .product-card .info{padding:14px 2px 0;text-align:left}
-.cat-grid .product-card h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--ink)}
-.cat-grid .product-card .price{font-size:.78rem;color:var(--muted);margin-top:4px}
-.cat-grid .product-card .price::before{content:"Prix de vente ";letter-spacing:.14em;text-transform:uppercase;font-size:.56rem;margin-right:6px}
+/* Grille façon Deloison : 4 col, vignette blanche, pas d'effet hover, texte centré dans la photo, typo fine */
+.cat-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:40px 28px}
+.cat-grid .product-card{position:relative}
+.cat-grid .product-card .thumb{aspect-ratio:1/1;background:#fff;border:none;overflow:hidden}
+.cat-grid .product-card .thumb img{object-fit:contain;padding:0;transition:none !important}
+.cat-grid .product-card .thumb:hover img{transform:none !important}
+.cat-grid .product-card .info{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;color:var(--ink)}
+.cat-grid .product-card h3{font-family:var(--sans);font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;font-weight:300;color:var(--ink)}
+.cat-grid .product-card .price{font-size:.68rem;color:var(--muted);margin-top:6px;font-weight:300;letter-spacing:.08em}
+.cat-grid .product-card .price::before{content:"Prix de vente ";letter-spacing:.16em;text-transform:uppercase;font-size:.5rem;margin-right:6px}
 .cat-grid .product-card .short,.cat-grid .product-card .cat-tag{display:none}
 .cat-grid .try-link{display:none}
 .pagination{display:flex;justify-content:center;gap:18px;padding:36px 0 10px;font-size:.75rem}
